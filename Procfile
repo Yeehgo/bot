@@ -1,0 +1,1 @@
+worker: python mi_bot.py
